@@ -1,4 +1,4 @@
-# Shivangi Chaudhary, portfolio
+# My portfolio
 
 A static site: no build step, no dependencies. Open `index.html` in a browser to run it.
 
@@ -17,9 +17,3 @@ img/           pictures; save new ones as compressed .webp
 - **Research, experience, volunteering:** copy an existing entry in its section.
 - **Interest popups:** add the item's name to the right list in `js/data.js`.
   Lists: `p` projects, `c` certificates, `r` research, `v` volunteering, `g` games, `w` client work, `o` own designs.
-
-## Putting it online (GitHub Pages)
-
-1. Create a repository named `<your-username>.github.io`.
-2. Upload everything in this folder, keeping the folder structure.
-3. Settings, Pages, deploy from the `main` branch, root folder.

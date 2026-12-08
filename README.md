@@ -8,7 +8,7 @@
 
 A responsive, interactive personal portfolio for **Shivangi Chaudhary**, a CSE (AI/ML) student who explores software development, artificial intelligence, data science, design, research, languages and game development.
 
-🔗 **Repository:** https://github.com/shivangichaudhary-cse/My-Portfolio
+🔗 **Live Site:** https://shivangichaudhary-cse.github.io/My-Portfolio/
 
 > This site is written with plain HTML, CSS and JavaScript. It has no framework, package installation or build step.
 
